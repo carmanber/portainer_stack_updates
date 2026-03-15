@@ -1,0 +1,12 @@
+{
+  "domain": "portainer_stack_updates",
+  "name": "Portainer Stack Updates",
+  "version": "1.4.0",
+  "documentation": "https://github.com/carmanber/portainer_stack_updates#readme",
+  "issue_tracker": "https://github.com/carmanber/portainer_stack_updates/issues",
+  "requirements": [],
+  "codeowners": [
+    "@carmanber"
+  ],
+  "iot_class": "local_polling"
+}

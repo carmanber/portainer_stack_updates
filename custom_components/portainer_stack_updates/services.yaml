@@ -1,0 +1,21 @@
+reload:
+  name: Reload Portainer Stacks
+  description: Reload stack entities and refresh update states from Portainer.
+
+update_pinned:
+  name: Apply Pinned Tag Updates
+  description: Update pinned image tags for a stack to the detected target tags and redeploy.
+  fields:
+    entity_id:
+      name: Entity ID
+      description: Update entity id (for example update.portainer_romm).
+      required: true
+      selector:
+        entity:
+          domain: update
+    confirm:
+      name: Confirm
+      description: Must be true to apply compose tag changes.
+      required: true
+      selector:
+        boolean:
